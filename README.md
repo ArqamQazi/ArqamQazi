@@ -1,13 +1,30 @@
-<h1 align="center">Hi 👋, I'm Arqam Qazi</h1>
-<h3 align="center">A passionate Programmer</h3>
+# Hi, I'm Arqam Qazi
 
-- 👨‍💻 All of my projects are available at [https://github.com/ArqamQazi](https://github.com/ArqamQazi?tab=repositories)
+I build Linux tooling and maintain AppImage packages. My personal repositories live on my [Repositories tab](https://github.com/ArqamQazi?tab=repositories), and the projects I created at [pkgforge-dev](https://github.com/pkgforge-dev) are listed below because GitHub does not display organization repositories there.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">  </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> </p>
+## Projects at pkgforge-dev
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=arqamqazi&show_icons=true&locale=en&layout=compact" alt="arqamqazi" /></p>
+### Tooling
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=arqamqazi&show_icons=true&locale=en" alt="arqamqazi" /></p>
+- **[Anylinux-Metadata](https://github.com/pkgforge-dev/Anylinux-Metadata)** ([Web Portal](https://pkgforge-dev.github.io/Anylinux-Metadata/)): AppStream metadata, sandbox manifests, validation pipeline, and static web catalog for AnyLinux AppImages not distributed on Flathub.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=arqamqazi&" alt="arqamqazi" /></p>
+### AppImages
+
+| Repository | Description |
+| :--- | :--- |
+| [Chrome-AppImage](https://github.com/pkgforge-dev/Chrome-AppImage) | Unofficial Anylinux AppImage of Google Chrome |
+| [Firefox-AppImage](https://github.com/pkgforge-dev/Firefox-AppImage) | Unofficial Anylinux AppImage of Firefox |
+| [Gnome-AppImage](https://github.com/pkgforge-dev/Gnome-AppImage) | Unofficial AppImage of Gnome Desktop Environment |
+| [Pix-AppImage](https://github.com/pkgforge-dev/Pix-AppImage) | Unofficial Anylinux AppImage of Pix, for organizing, browsing, and editing photos |
+| [RadDebugger-AppImage](https://github.com/pkgforge-dev/RadDebugger-AppImage) | Unofficial Anylinux AppImage of RAD Debugger, a native graphical debugger |
+| [TagStudio-AppImage](https://github.com/pkgforge-dev/TagStudio-AppImage) | Unofficial Anylinux AppImage of TagStudio, a photo and file organization system |
+| [Velocitty-AppImage](https://github.com/pkgforge-dev/Velocitty-AppImage) | Unofficial Anylinux AppImage of Velocitty, a GTK4/Libadwaita terminal emulator |
+| [Warpinator-AppImage](https://github.com/pkgforge-dev/Warpinator-AppImage) | Unofficial Anylinux AppImage of Warpinator, for sharing files across the LAN |
+| [Xed-AppImage](https://github.com/pkgforge-dev/Xed-AppImage) | Unofficial Anylinux AppImage of Xed, a lightweight text editor from Linux Mint X-Apps |
+| [Xepub-AppImage](https://github.com/pkgforge-dev/Xepub-AppImage) | Unofficial Anylinux AppImage of Xepub, a paginated EPUB reader for Linux |
+| [Xreader-AppImage](https://github.com/pkgforge-dev/Xreader-AppImage) | Unofficial Anylinux AppImage of Xreader, a multi-page document viewer |
+| [Xviewer-AppImage](https://github.com/pkgforge-dev/Xviewer-AppImage) | Unofficial Anylinux AppImage of Xviewer, an image viewer from Linux Mint |
+
+## Stats
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=arqamqazi)
